@@ -1,0 +1,35 @@
+{
+  "nodes": [
+    {
+      "id": "entry",
+      "position": {
+        "x": -360,
+        "y": -20
+      }
+    },
+    {
+      "id": "3d39b209b5",
+      "position": {
+        "x": -140,
+        "y": 65
+      }
+    }
+  ],
+  "links": [
+    {
+      "source": "entry",
+      "sourcePort": "out0",
+      "target": "3d39b209b5",
+      "points": [
+        {
+          "x": -160,
+          "y": 60
+        },
+        {
+          "x": -139,
+          "y": 83
+        }
+      ]
+    }
+  ]
+}

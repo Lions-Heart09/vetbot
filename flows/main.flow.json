@@ -1,0 +1,39 @@
+{
+  "version": "0.0.1",
+  "catchAll": {
+    "onReceive": [],
+    "next": []
+  },
+  "startNode": "Inicio",
+  "nodes": [
+    {
+      "id": "entry",
+      "name": "Inicio",
+      "next": [
+        {
+          "condition": "true",
+          "node": "node-2291"
+        }
+      ],
+      "onEnter": [
+        "say #!builtin_card-9bUeHF"
+      ],
+      "onReceive": null
+    },
+    {
+      "id": "3d39b209b5",
+      "name": "node-2291",
+      "next": [
+        {
+          "condition": "true",
+          "node": ""
+        }
+      ],
+      "onEnter": [],
+      "onReceive": [
+        "say #!builtin_carousel-W3HjAN"
+      ],
+      "type": "standard"
+    }
+  ]
+}

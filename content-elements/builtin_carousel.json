@@ -1,0 +1,35 @@
+[
+  {
+    "id": "builtin_carousel-W3HjAN",
+    "formData": {
+      "typing$en": true,
+      "items$en": [
+        {
+          "title": "carrosel 1",
+          "image": "/api/v1/bots/botvet/media/5swx6xi14nk7szelmjfl-Hero%20screenshot.png",
+          "actions": [
+            {
+              "action": "Say something",
+              "title": "ação carrosel1",
+              "text": "Algo 1"
+            }
+          ]
+        },
+        {
+          "title": "Carrosel 2",
+          "image": "/api/v1/bots/botvet/media/u868c1yfd4rurzszreee-20250621_2223_image.png",
+          "actions": [
+            {
+              "action": "Say something",
+              "title": "botao 2 carrosel",
+              "text": "algo algo algo 2"
+            }
+          ]
+        }
+      ]
+    },
+    "createdBy": "admin",
+    "createdOn": "2025-08-04T19:21:04.525Z",
+    "modifiedOn": "2025-08-04T19:21:04.525Z"
+  }
+]

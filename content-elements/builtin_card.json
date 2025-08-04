@@ -1,0 +1,18 @@
+[
+  {
+    "id": "builtin_card-9bUeHF",
+    "formData": {
+      "title$en": "Mensagem de boas vindas",
+      "actions$en": [
+        {
+          "action": "Say something",
+          "text": "Ola, em que poderiamo ajudar?",
+          "title": "Action 1"
+        }
+      ]
+    },
+    "createdBy": "admin",
+    "createdOn": "2025-08-04T19:16:44.044Z",
+    "modifiedOn": "2025-08-04T19:16:44.044Z"
+  }
+]
